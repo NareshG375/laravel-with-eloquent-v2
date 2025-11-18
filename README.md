@@ -30,6 +30,7 @@ This project demonstrates **CRUD (Create, Read, Update, Delete)** operations usi
 1. **Clone the Repository**
      
     git clone https://github.com/NareshG375/laravel-with-eloquent-v2.git
+    
     cd laravel-with-eloquent-v2
     
 
